@@ -1,1 +1,15 @@
-
+tensorflow==2.15.0
+keras==2.15.0
+numpy<2.0
+pandas
+opencv-python
+Pillow
+albumentations<2.0
+plotly
+matplotlib
+seaborn
+scikit-learn
+scipy
+pydot
+Flask
+jupyter
